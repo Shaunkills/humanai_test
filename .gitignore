@@ -17,6 +17,9 @@ __pycache__/
 # Large datasets
 data/wikiart/
 
+#Download images
+data/wikiart_images/
+
 # OS files
 .DS_Store
 Thumbs.db
